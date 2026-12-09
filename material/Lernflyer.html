@@ -1,0 +1,175 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Lernflyer Mathe</title><style>
+@page { size: A4; margin: 13mm 14mm; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 10.2pt; line-height: 1.32; color: #1d2430; margin: 0; }
+h1 { font-size: 19pt; margin: 0 0 2px; color: #123b6d; }
+h1 small { font-size: 10pt; color: #6b7686; font-weight: normal; display: block; margin-top: 2px; }
+h2 { font-size: 13pt; margin: 9px 0 4px; padding: 4px 9px; border-radius: 5px; color: #fff; }
+h3 { font-size: 11pt; margin: 8px 0 3px; color: #123b6d; }
+.lin h2, h2.lin { background: #1f6fb2; }
+.quad h2, h2.quad { background: #b5482f; }
+.pot h2, h2.pot { background: #2e8a57; }
+.page { page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+.cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px 14px; }
+.box { border: 1.5px solid #c9d3df; border-radius: 7px; padding: 6px 10px; margin: 5px 0; break-inside: avoid; }
+.key { background: #fff7d6; border-color: #e9c84a; }
+.warn { background: #fdecea; border-color: #e8a29a; }
+.ex { background: #eef5fb; border-color: #a9c7e3; }
+.f { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; font-size: 12pt; white-space: nowrap; }
+.big { font-size: 14pt; }
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: 0.92em; margin: 0 2px; }
+.frac > span:first-child { border-bottom: 1px solid currentColor; padding: 0 2px; }
+table { border-collapse: collapse; width: 100%; }
+td, th { border: 1px solid #c9d3df; padding: 3px 6px; vertical-align: top; text-align: left; }
+th { background: #eef2f6; }
+ol.tasks > li { margin-bottom: 9px; break-inside: avoid; }
+ol.sub { list-style: lower-alpha; padding-left: 20px; }
+.head { display: flex; justify-content: space-between; border-bottom: 2px solid #123b6d; padding-bottom: 4px; margin-bottom: 6px; }
+.name { font-size: 9.5pt; color: #555; align-self: flex-end; }
+.space { border-bottom: 1px dotted #aaa; height: 22px; }
+.center { text-align: center; }
+.sol li { margin-bottom: 3px; }
+.small { font-size: 9pt; color: #555; }
+.tag { display:inline-block; background:#123b6d; color:#fff; border-radius:4px; padding:0 6px; font-size:9pt; margin-right:4px; }
+</style></head><body>
+<div class="page lin">
+<h1>Lernflyer Mathe – Klassenarbeit <small>Lineare Funktionen · Quadratische Funktionen · Potenzgesetze</small></h1>
+
+<h2>1 · Lineare Funktionen</h2>
+<div class="cols">
+<div>
+<div class="box key"><span class="f big">f(x) = m·x + b</span><br>
+<b>m</b> = Steigung &nbsp;(m&gt;0 steigt, m&lt;0 fällt, m=0 waagerecht)<br>
+<b>b</b> = y-Achsenabschnitt (Schnittpunkt mit der y-Achse: (0|b))</div>
+
+<h3>Zeichnen in 3 Schritten</h3>
+<ol style="margin:0;padding-left:18px">
+<li><b>b</b> auf der y-Achse markieren.</li>
+<li><b>Steigungsdreieck</b>: von dort <b>1 nach rechts, m nach oben</b> (bei negativem m nach unten).<br>
+Bei Bruch m = <span class="f"><span class="frac"><span>2</span><span>3</span></span></span>: <b>3 nach rechts, 2 nach oben</b>.</li>
+<li>Beide Punkte mit dem Lineal verbinden.</li>
+</ol>
+
+<h3>Ablesen aus dem Graphen</h3>
+<ul style="margin:0;padding-left:18px">
+<li><b>b</b>: Wo schneidet die Gerade die y-Achse?</li>
+<li><b>m</b>: Zwei <i>gut ablesbare</i> Gitterpunkte suchen, Steigungsdreieck:
+<span class="f">m = <span class="frac"><span>Δy</span><span>Δx</span></span> = <span class="frac"><span>hoch/runter</span><span>nach rechts</span></span></span></li>
+</ul>
+</div>
+<div class="center">
+<svg class="plot" width="146" height="146" viewBox="-1 -1 146 146" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="0" x2="0" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="18" y1="0" x2="18" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="36" y1="0" x2="36" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="54" y1="0" x2="54" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="72" y1="0" x2="72" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="90" y1="0" x2="90" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="108" y1="0" x2="108" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="126" y1="0" x2="126" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="144" y1="0" x2="144" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="144" x2="144" y2="144" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="126" x2="144" y2="126" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="108" x2="144" y2="108" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="90" x2="144" y2="90" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="72" x2="144" y2="72" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="54" x2="144" y2="54" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="36" x2="144" y2="36" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="18" x2="144" y2="18" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="0" x2="144" y2="0" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="90" x2="144" y2="90" stroke="#222" stroke-width="1.4"/><line x1="54" y1="0" x2="54" y2="144" stroke="#222" stroke-width="1.4"/><polygon points="144,90 137,86 137,94" fill="#222"/><polygon points="54,0 50,7 58,7" fill="#222"/><text x="134" y="105" font-size="12" font-style="italic">x</text><text x="60" y="11" font-size="12" font-style="italic">y</text><text x="18" y="101" font-size="8" text-anchor="middle" fill="#555">-2</text><text x="36" y="101" font-size="8" text-anchor="middle" fill="#555">-1</text><text x="72" y="101" font-size="8" text-anchor="middle" fill="#555">1</text><text x="90" y="101" font-size="8" text-anchor="middle" fill="#555">2</text><text x="108" y="101" font-size="8" text-anchor="middle" fill="#555">3</text><text x="126" y="101" font-size="8" text-anchor="middle" fill="#555">4</text><text x="51" y="129" font-size="8" text-anchor="end" fill="#555">-2</text><text x="51" y="111" font-size="8" text-anchor="end" fill="#555">-1</text><text x="51" y="75" font-size="8" text-anchor="end" fill="#555">1</text><text x="51" y="57" font-size="8" text-anchor="end" fill="#555">2</text><text x="51" y="39" font-size="8" text-anchor="end" fill="#555">3</text><text x="51" y="21" font-size="8" text-anchor="end" fill="#555">4</text><defs><clipPath id="c144144-3"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><polyline clip-path="url(#c144144-3)" points="0.0,108.0 0.4,107.8 0.7,107.5 1.1,107.3 1.4,107.0 1.8,106.8 2.2,106.6 2.5,106.3 2.9,106.1 3.2,105.8 3.6,105.6 4.0,105.4 4.3,105.1 4.7,104.9 5.0,104.6 5.4,104.4 5.8,104.2 6.1,103.9 6.5,103.7 6.8,103.4 7.2,103.2 7.6,103.0 7.9,102.7 8.3,102.5 8.6,102.2 9.0,102.0 9.4,101.8 9.7,101.5 10.1,101.3 10.4,101.0 10.8,100.8 11.2,100.6 11.5,100.3 11.9,100.1 12.2,99.8 12.6,99.6 13.0,99.4 13.3,99.1 13.7,98.9 14.0,98.6 14.4,98.4 14.8,98.2 15.1,97.9 15.5,97.7 15.8,97.4 16.2,97.2 16.6,97.0 16.9,96.7 17.3,96.5 17.6,96.2 18.0,96.0 18.4,95.8 18.7,95.5 19.1,95.3 19.4,95.0 19.8,94.8 20.2,94.6 20.5,94.3 20.9,94.1 21.2,93.8 21.6,93.6 22.0,93.4 22.3,93.1 22.7,92.9 23.0,92.6 23.4,92.4 23.8,92.2 24.1,91.9 24.5,91.7 24.8,91.4 25.2,91.2 25.6,91.0 25.9,90.7 26.3,90.5 26.6,90.2 27.0,90.0 27.4,89.8 27.7,89.5 28.1,89.3 28.4,89.0 28.8,88.8 29.2,88.6 29.5,88.3 29.9,88.1 30.2,87.8 30.6,87.6 31.0,87.4 31.3,87.1 31.7,86.9 32.0,86.6 32.4,86.4 32.8,86.2 33.1,85.9 33.5,85.7 33.8,85.4 34.2,85.2 34.6,85.0 34.9,84.7 35.3,84.5 35.6,84.2 36.0,84.0 36.4,83.8 36.7,83.5 37.1,83.3 37.4,83.0 37.8,82.8 38.2,82.6 38.5,82.3 38.9,82.1 39.2,81.8 39.6,81.6 40.0,81.4 40.3,81.1 40.7,80.9 41.0,80.6 41.4,80.4 41.8,80.2 42.1,79.9 42.5,79.7 42.8,79.4 43.2,79.2 43.6,79.0 43.9,78.7 44.3,78.5 44.6,78.2 45.0,78.0 45.4,77.8 45.7,77.5 46.1,77.3 46.4,77.0 46.8,76.8 47.2,76.6 47.5,76.3 47.9,76.1 48.2,75.8 48.6,75.6 49.0,75.4 49.3,75.1 49.7,74.9 50.0,74.6 50.4,74.4 50.8,74.2 51.1,73.9 51.5,73.7 51.8,73.4 52.2,73.2 52.6,73.0 52.9,72.7 53.3,72.5 53.6,72.2 54.0,72.0 54.4,71.8 54.7,71.5 55.1,71.3 55.4,71.0 55.8,70.8 56.2,70.6 56.5,70.3 56.9,70.1 57.2,69.8 57.6,69.6 58.0,69.4 58.3,69.1 58.7,68.9 59.0,68.6 59.4,68.4 59.8,68.2 60.1,67.9 60.5,67.7 60.8,67.4 61.2,67.2 61.6,67.0 61.9,66.7 62.3,66.5 62.6,66.2 63.0,66.0 63.4,65.8 63.7,65.5 64.1,65.3 64.4,65.0 64.8,64.8 65.2,64.6 65.5,64.3 65.9,64.1 66.2,63.8 66.6,63.6 67.0,63.4 67.3,63.1 67.7,62.9 68.0,62.6 68.4,62.4 68.8,62.2 69.1,61.9 69.5,61.7 69.8,61.4 70.2,61.2 70.6,61.0 70.9,60.7 71.3,60.5 71.6,60.2 72.0,60.0 72.4,59.8 72.7,59.5 73.1,59.3 73.4,59.0 73.8,58.8 74.2,58.6 74.5,58.3 74.9,58.1 75.2,57.8 75.6,57.6 76.0,57.4 76.3,57.1 76.7,56.9 77.0,56.6 77.4,56.4 77.8,56.2 78.1,55.9 78.5,55.7 78.8,55.4 79.2,55.2 79.6,55.0 79.9,54.7 80.3,54.5 80.6,54.2 81.0,54.0 81.4,53.8 81.7,53.5 82.1,53.3 82.4,53.0 82.8,52.8 83.2,52.6 83.5,52.3 83.9,52.1 84.2,51.8 84.6,51.6 85.0,51.4 85.3,51.1 85.7,50.9 86.0,50.6 86.4,50.4 86.8,50.2 87.1,49.9 87.5,49.7 87.8,49.4 88.2,49.2 88.6,49.0 88.9,48.7 89.3,48.5 89.6,48.2 90.0,48.0 90.4,47.8 90.7,47.5 91.1,47.3 91.4,47.0 91.8,46.8 92.2,46.6 92.5,46.3 92.9,46.1 93.2,45.8 93.6,45.6 94.0,45.4 94.3,45.1 94.7,44.9 95.0,44.6 95.4,44.4 95.8,44.2 96.1,43.9 96.5,43.7 96.8,43.4 97.2,43.2 97.6,43.0 97.9,42.7 98.3,42.5 98.6,42.2 99.0,42.0 99.4,41.8 99.7,41.5 100.1,41.3 100.4,41.0 100.8,40.8 101.2,40.6 101.5,40.3 101.9,40.1 102.2,39.8 102.6,39.6 103.0,39.4 103.3,39.1 103.7,38.9 104.0,38.6 104.4,38.4 104.8,38.2 105.1,37.9 105.5,37.7 105.8,37.4 106.2,37.2 106.6,37.0 106.9,36.7 107.3,36.5 107.6,36.2 108.0,36.0 108.4,35.8 108.7,35.5 109.1,35.3 109.4,35.0 109.8,34.8 110.2,34.6 110.5,34.3 110.9,34.1 111.2,33.8 111.6,33.6 112.0,33.4 112.3,33.1 112.7,32.9 113.0,32.6 113.4,32.4 113.8,32.2 114.1,31.9 114.5,31.7 114.8,31.4 115.2,31.2 115.6,31.0 115.9,30.7 116.3,30.5 116.6,30.2 117.0,30.0 117.4,29.8 117.7,29.5 118.1,29.3 118.4,29.0 118.8,28.8 119.2,28.6 119.5,28.3 119.9,28.1 120.2,27.8 120.6,27.6 121.0,27.4 121.3,27.1 121.7,26.9 122.0,26.6 122.4,26.4 122.8,26.2 123.1,25.9 123.5,25.7 123.8,25.4 124.2,25.2 124.6,25.0 124.9,24.7 125.3,24.5 125.6,24.2 126.0,24.0 126.4,23.8 126.7,23.5 127.1,23.3 127.4,23.0 127.8,22.8 128.2,22.6 128.5,22.3 128.9,22.1 129.2,21.8 129.6,21.6 130.0,21.4 130.3,21.1 130.7,20.9 131.0,20.6 131.4,20.4 131.8,20.2 132.1,19.9 132.5,19.7 132.8,19.4 133.2,19.2 133.6,19.0 133.9,18.7 134.3,18.5 134.6,18.2 135.0,18.0 135.4,17.8 135.7,17.5 136.1,17.3 136.4,17.0 136.8,16.8 137.2,16.6 137.5,16.3 137.9,16.1 138.2,15.8 138.6,15.6 139.0,15.4 139.3,15.1 139.7,14.9 140.0,14.6 140.4,14.4 140.8,14.2 141.1,13.9 141.5,13.7 141.8,13.4 142.2,13.2 142.6,13.0 142.9,12.7 143.3,12.5 143.6,12.2 144.0,12.0" fill="none" stroke="#1f6fb2" stroke-width="2.2"/><text x="123.8" y="23.8" font-size="13" font-weight="bold" fill="#1f6fb2">f</text><circle cx="54" cy="72" r="3.2" fill="#b5482f"/><text x="59" y="67" font-size="11" font-weight="bold" fill="#b5482f">b = 1</text><circle cx="108" cy="36" r="3.2" fill="#1f6fb2"/><text x="113" y="31" font-size="11" font-weight="bold" fill="#1f6fb2"></text></svg>
+<div class="small">f(x) = <span class="f"><span class="frac"><span>2</span><span>3</span></span></span>x + 1 &nbsp;→ Start bei (0|1), 3 rechts, 2 hoch</div>
+</div>
+</div>
+
+<div class="cols">
+<div class="box ex">
+<b>Gleichung aus 2 Punkten</b> &nbsp;P(x₁|y₁), Q(x₂|y₂)<br>
+① <span class="f">m = <span class="frac"><span>y₂ − y₁</span><span>x₂ − x₁</span></span></span><br>
+② einen Punkt in <span class="f">y = mx + b</span> einsetzen → b ausrechnen<br>
+<b>Bsp.:</b> P(1|3), Q(3|7): <span class="f">m = <span class="frac"><span>7 − 3</span><span>3 − 1</span></span> = <span class="frac"><span>4</span><span>2</span></span> = 2</span><br>
+P einsetzen: 3 = 2·1 + b → <b>b = 1</b> → <b>f(x) = 2x + 1</b>
+</div>
+<div class="box ex">
+<b>Gleichung aus 1 Punkt + Steigung</b><br>
+m einsetzen, Punkt einsetzen, nach b auflösen: <span class="f">b = y − m·x</span><br>
+<b>Bsp.:</b> m = −3, P(2|1): 1 = −3·2 + b → 1 = −6 + b → <b>b = 7</b><br>→ <b>f(x) = −3x + 7</b><br>
+<span class="small">Parallele Geraden haben <b>dieselbe Steigung m</b>.</span>
+</div>
+</div>
+<div class="cols">
+<div class="box"><b>Nullstelle</b> (Schnitt mit x-Achse): f(x) = 0 setzen.<br>
+2x − 6 = 0 → 2x = 6 → <b>x = 3</b> &nbsp;→ N(3|0)</div>
+<div class="box"><b>Punktprobe</b>: Liegt P(4|2) auf f(x)=2x−6?<br>
+x einsetzen: 2·4 − 6 = 2 = y → P liegt auf der Geraden.</div>
+</div>
+
+<h2 class="pot">3 · Potenzgesetze</h2>
+<div class="cols">
+<table>
+<tr><th>Regel</th><th>Beispiel</th></tr>
+<tr><td class="f">aᵐ · aⁿ = aᵐ⁺ⁿ</td><td class="f">x³ · x⁴ = x⁷</td></tr>
+<tr><td class="f">aᵐ : aⁿ = aᵐ⁻ⁿ</td><td class="f">x⁸ : x⁵ = x³</td></tr>
+<tr><td class="f">(aᵐ)ⁿ = aᵐ·ⁿ</td><td class="f">(x²)⁵ = x¹⁰</td></tr>
+<tr><td class="f">aⁿ · bⁿ = (a·b)ⁿ</td><td class="f">2³·5³ = 10³ = 1000</td></tr>
+<tr><td class="f">aⁿ : bⁿ = (a:b)ⁿ</td><td class="f">6⁴ : 3⁴ = 2⁴ = 16</td></tr>
+</table>
+<table>
+<tr><th>Sonderfälle</th><th>Beispiel</th></tr>
+<tr><td class="f">a⁰ = 1</td><td class="f">7⁰ = 1</td></tr>
+<tr><td class="f">a⁻ⁿ = <span class="frac"><span>1</span><span>aⁿ</span></span></td><td class="f">2⁻³ = <span class="frac"><span>1</span><span>8</span></span></td></tr>
+<tr><td class="f">a<sup>1/n</sup> = <sup>n</sup>√a</td><td class="f">9<sup>1/2</sup> = √9 = 3</td></tr>
+<tr><td class="f">a<sup>m/n</sup> = <sup>n</sup>√aᵐ</td><td class="f">8<sup>2/3</sup> = (∛8)² = 4</td></tr>
+</table>
+</div>
+<div class="box warn"><b>Typische Fehler:</b>
+&nbsp; x² + x³ ≠ x⁵ (Plus: <b>nicht</b> zusammenfassbar!) &nbsp;·&nbsp;
+(a+b)² ≠ a²+b² &nbsp;·&nbsp; −3² = −9, aber (−3)² = 9 &nbsp;·&nbsp; a⁻² ≠ −a² &nbsp;·&nbsp; (2x)³ = 8x³ (Zahl <b>auch</b> potenzieren!)</div>
+</div>
+
+<div class="page quad">
+<h2>2 · Quadratische Funktionen</h2>
+<div class="cols">
+<div>
+<div class="box key">
+<b>Bedeutung von a</b> (Zahl vor dem x²):<br>
+a &gt; 0: nach <b>oben</b> offen ∪ &nbsp;&nbsp; a &lt; 0: nach <b>unten</b> offen ∩<br>
+|a| &gt; 1: <b>gestreckt</b> (schmaler) &nbsp; |a| &lt; 1: <b>gestaucht</b> (breiter)<br>
+a = 1: Normalparabel
+</div>
+</div>
+<div class="center">
+<svg class="plot" width="173" height="154" viewBox="-1 -1 173 154" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="0" x2="0" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="19" y1="0" x2="19" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="38" y1="0" x2="38" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="57" y1="0" x2="57" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="76" y1="0" x2="76" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="95" y1="0" x2="95" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="114" y1="0" x2="114" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="133" y1="0" x2="133" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="152" y1="0" x2="152" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="171" y1="0" x2="171" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="152" x2="171" y2="152" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="133" x2="171" y2="133" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="114" x2="171" y2="114" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="95" x2="171" y2="95" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="76" x2="171" y2="76" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="57" x2="171" y2="57" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="38" x2="171" y2="38" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="19" x2="171" y2="19" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="0" x2="171" y2="0" stroke="#cfd8e3" stroke-width="0.7"/><line x1="0" y1="95" x2="171" y2="95" stroke="#222" stroke-width="1.4"/><line x1="76" y1="0" x2="76" y2="152" stroke="#222" stroke-width="1.4"/><polygon points="171,95 164,91 164,99" fill="#222"/><polygon points="76,0 72,7 80,7" fill="#222"/><text x="161" y="110" font-size="12" font-style="italic">x</text><text x="82" y="11" font-size="12" font-style="italic">y</text><text x="19" y="106" font-size="8" text-anchor="middle" fill="#555">-3</text><text x="38" y="106" font-size="8" text-anchor="middle" fill="#555">-2</text><text x="57" y="106" font-size="8" text-anchor="middle" fill="#555">-1</text><text x="95" y="106" font-size="8" text-anchor="middle" fill="#555">1</text><text x="114" y="106" font-size="8" text-anchor="middle" fill="#555">2</text><text x="133" y="106" font-size="8" text-anchor="middle" fill="#555">3</text><text x="152" y="106" font-size="8" text-anchor="middle" fill="#555">4</text><text x="73" y="136" font-size="8" text-anchor="end" fill="#555">-2</text><text x="73" y="117" font-size="8" text-anchor="end" fill="#555">-1</text><text x="73" y="79" font-size="8" text-anchor="end" fill="#555">1</text><text x="73" y="60" font-size="8" text-anchor="end" fill="#555">2</text><text x="73" y="41" font-size="8" text-anchor="end" fill="#555">3</text><text x="73" y="22" font-size="8" text-anchor="end" fill="#555">4</text><defs><clipPath id="c171152-4"><rect x="0" y="0" width="171" height="152"/></clipPath></defs><polyline clip-path="url(#c171152-4)" points="29.5,-92.8 29.9,-89.9 30.4,-87.0 30.8,-84.1 31.2,-81.2 31.6,-78.3 32.1,-75.5 32.5,-72.7 32.9,-69.9 33.3,-67.1 33.8,-64.3 34.2,-61.6 34.6,-58.8 35.1,-56.1 35.5,-53.4 35.9,-50.8 36.3,-48.1 36.8,-45.5 37.2,-42.9 37.6,-40.3 38.0,-37.7 38.5,-35.2 38.9,-32.6 39.3,-30.1 39.8,-27.6 40.2,-25.1 40.6,-22.7 41.0,-20.2 41.5,-17.8 41.9,-15.4 42.3,-13.0 42.8,-10.7 43.2,-8.3 43.6,-6.0 44.0,-3.7 44.5,-1.4 44.9,0.8 45.3,3.1 45.7,5.3 46.2,7.5 46.6,9.7 47.0,11.9 47.5,14.0 47.9,16.1 48.3,18.3 48.7,20.3 49.2,22.4 49.6,24.5 50.0,26.5 50.4,28.5 50.9,30.5 51.3,32.5 51.7,34.4 52.2,36.4 52.6,38.3 53.0,40.2 53.4,42.1 53.9,43.9 54.3,45.8 54.7,47.6 55.1,49.4 55.6,51.2 56.0,53.0 56.4,54.7 56.9,56.4 57.3,58.1 57.7,59.8 58.1,61.5 58.6,63.1 59.0,64.8 59.4,66.4 59.9,68.0 60.3,69.5 60.7,71.1 61.1,72.6 61.6,74.1 62.0,75.6 62.4,77.1 62.8,78.6 63.3,80.0 63.7,81.4 64.1,82.8 64.6,84.2 65.0,85.6 65.4,86.9 65.8,88.2 66.3,89.5 66.7,90.8 67.1,92.1 67.5,93.3 68.0,94.6 68.4,95.8 68.8,96.9 69.3,98.1 69.7,99.3 70.1,100.4 70.5,101.5 71.0,102.6 71.4,103.7 71.8,104.7 72.2,105.8 72.7,106.8 73.1,107.8 73.5,108.7 74.0,109.7 74.4,110.6 74.8,111.6 75.2,112.4 75.7,113.3 76.1,114.2 76.5,115.0 77.0,115.9 77.4,116.7 77.8,117.4 78.2,118.2 78.7,118.9 79.1,119.7 79.5,120.4 79.9,121.1 80.4,121.7 80.8,122.4 81.2,123.0 81.7,123.6 82.1,124.2 82.5,124.8 82.9,125.3 83.4,125.9 83.8,126.4 84.2,126.9 84.6,127.4 85.1,127.8 85.5,128.2 85.9,128.7 86.4,129.1 86.8,129.4 87.2,129.8 87.6,130.1 88.1,130.5 88.5,130.8 88.9,131.1 89.3,131.3 89.8,131.6 90.2,131.8 90.6,132.0 91.1,132.2 91.5,132.3 91.9,132.5 92.3,132.6 92.8,132.7 93.2,132.8 93.6,132.9 94.0,133.0 94.5,133.0 94.9,133.0 95.3,133.0 95.8,133.0 96.2,132.9 96.6,132.9 97.0,132.8 97.5,132.7 97.9,132.6 98.3,132.4 98.8,132.3 99.2,132.1 99.6,131.9 100.0,131.7 100.5,131.4 100.9,131.2 101.3,130.9 101.7,130.6 102.2,130.3 102.6,130.0 103.0,129.6 103.5,129.2 103.9,128.8 104.3,128.4 104.7,128.0 105.2,127.6 105.6,127.1 106.0,126.6 106.4,126.1 106.9,125.6 107.3,125.0 107.7,124.5 108.2,123.9 108.6,123.3 109.0,122.7 109.4,122.0 109.9,121.4 110.3,120.7 110.7,120.0 111.1,119.3 111.6,118.5 112.0,117.8 112.4,117.0 112.9,116.2 113.3,115.4 113.7,114.6 114.1,113.7 114.6,112.8 115.0,112.0 115.4,111.0 115.9,110.1 116.3,109.2 116.7,108.2 117.1,107.2 117.6,106.2 118.0,105.2 118.4,104.1 118.8,103.1 119.3,102.0 119.7,100.9 120.1,99.8 120.6,98.6 121.0,97.5 121.4,96.3 121.8,95.1 122.3,93.9 122.7,92.6 123.1,91.4 123.5,90.1 124.0,88.8 124.4,87.5 124.8,86.2 125.3,84.8 125.7,83.4 126.1,82.1 126.5,80.6 127.0,79.2 127.4,77.8 127.8,76.3 128.2,74.8 128.7,73.3 129.1,71.8 129.5,70.2 130.0,68.7 130.4,67.1 130.8,65.5 131.2,63.9 131.7,62.2 132.1,60.6 132.5,58.9 133.0,57.2 133.4,55.5 133.8,53.7 134.2,52.0 134.7,50.2 135.1,48.4 135.5,46.6 135.9,44.8 136.4,42.9 136.8,41.0 137.2,39.1 137.7,37.2 138.1,35.3 138.5,33.4 138.9,31.4 139.4,29.4 139.8,27.4 140.2,25.4 140.6,23.3 141.1,21.3 141.5,19.2 141.9,17.1 142.4,15.0 142.8,12.8 143.2,10.7 143.6,8.5 144.1,6.3 144.5,4.1 144.9,1.8 145.3,-0.4 145.8,-2.7 146.2,-5.0 146.6,-7.3 147.1,-9.6 147.5,-12.0 147.9,-14.4 148.3,-16.8 148.8,-19.2 149.2,-21.6 149.6,-24.0 150.1,-26.5 150.5,-29.0 150.9,-31.5 151.3,-34.0 151.8,-36.6 152.2,-39.1 152.6,-41.7 153.0,-44.3 153.5,-46.9 153.9,-49.6 154.3,-52.3 154.8,-54.9 155.2,-57.6 155.6,-60.3 156.0,-63.1 156.5,-65.8 156.9,-68.6 157.3,-71.4 157.7,-74.2 158.2,-77.1 158.6,-79.9 159.0,-82.8 159.5,-85.7 159.9,-88.6 160.3,-91.5 160.7,-94.5" fill="none" stroke="#b5482f" stroke-width="2.2"/><text x="139.9" y="44.209999999999994" font-size="13" font-weight="bold" fill="#b5482f">f</text><polyline clip-path="url(#c171152-4)" points="0.0,104.5 0.4,103.2 0.9,102.0 1.3,100.7 1.7,99.4 2.1,98.2 2.6,97.0 3.0,95.8 3.4,94.5 3.8,93.3 4.3,92.2 4.7,91.0 5.1,89.8 5.6,88.6 6.0,87.5 6.4,86.3 6.8,85.2 7.3,84.1 7.7,83.0 8.1,81.9 8.6,80.8 9.0,79.7 9.4,78.6 9.8,77.5 10.3,76.5 10.7,75.4 11.1,74.4 11.5,73.4 12.0,72.4 12.4,71.4 12.8,70.4 13.3,69.4 13.7,68.4 14.1,67.4 14.5,66.5 15.0,65.5 15.4,64.6 15.8,63.6 16.2,62.7 16.7,61.8 17.1,60.9 17.5,60.0 18.0,59.1 18.4,58.2 18.8,57.4 19.2,56.5 19.7,55.7 20.1,54.8 20.5,54.0 20.9,53.2 21.4,52.4 21.8,51.6 22.2,50.8 22.7,50.0 23.1,49.3 23.5,48.5 23.9,47.8 24.4,47.0 24.8,46.3 25.2,45.6 25.7,44.9 26.1,44.2 26.5,43.5 26.9,42.8 27.4,42.1 27.8,41.5 28.2,40.8 28.6,40.2 29.1,39.5 29.5,38.9 29.9,38.3 30.4,37.7 30.8,37.1 31.2,36.5 31.6,35.9 32.1,35.4 32.5,34.8 32.9,34.3 33.3,33.7 33.8,33.2 34.2,32.7 34.6,32.2 35.1,31.7 35.5,31.2 35.9,30.7 36.3,30.2 36.8,29.8 37.2,29.3 37.6,28.9 38.0,28.5 38.5,28.0 38.9,27.6 39.3,27.2 39.8,26.8 40.2,26.4 40.6,26.1 41.0,25.7 41.5,25.3 41.9,25.0 42.3,24.7 42.8,24.3 43.2,24.0 43.6,23.7 44.0,23.4 44.5,23.1 44.9,22.9 45.3,22.6 45.7,22.3 46.2,22.1 46.6,21.8 47.0,21.6 47.5,21.4 47.9,21.2 48.3,21.0 48.7,20.8 49.2,20.6 49.6,20.4 50.0,20.3 50.4,20.1 50.9,20.0 51.3,19.9 51.7,19.7 52.2,19.6 52.6,19.5 53.0,19.4 53.4,19.3 53.9,19.3 54.3,19.2 54.7,19.1 55.1,19.1 55.6,19.1 56.0,19.0 56.4,19.0 56.9,19.0 57.3,19.0 57.7,19.0 58.1,19.0 58.6,19.1 59.0,19.1 59.4,19.2 59.9,19.2 60.3,19.3 60.7,19.4 61.1,19.4 61.6,19.5 62.0,19.7 62.4,19.8 62.8,19.9 63.3,20.0 63.7,20.2 64.1,20.3 64.6,20.5 65.0,20.7 65.4,20.9 65.8,21.1 66.3,21.3 66.7,21.5 67.1,21.7 67.5,21.9 68.0,22.2 68.4,22.4 68.8,22.7 69.3,23.0 69.7,23.2 70.1,23.5 70.5,23.8 71.0,24.1 71.4,24.5 71.8,24.8 72.2,25.1 72.7,25.5 73.1,25.8 73.5,26.2 74.0,26.6 74.4,27.0 74.8,27.3 75.2,27.8 75.7,28.2 76.1,28.6 76.5,29.0 77.0,29.5 77.4,29.9 77.8,30.4 78.2,30.9 78.7,31.3 79.1,31.8 79.5,32.3 79.9,32.9 80.4,33.4 80.8,33.9 81.2,34.4 81.7,35.0 82.1,35.6 82.5,36.1 82.9,36.7 83.4,37.3 83.8,37.9 84.2,38.5 84.6,39.1 85.1,39.7 85.5,40.4 85.9,41.0 86.4,41.7 86.8,42.3 87.2,43.0 87.6,43.7 88.1,44.4 88.5,45.1 88.9,45.8 89.3,46.5 89.8,47.3 90.2,48.0 90.6,48.8 91.1,49.5 91.5,50.3 91.9,51.1 92.3,51.9 92.8,52.7 93.2,53.5 93.6,54.3 94.0,55.1 94.5,56.0 94.9,56.8 95.3,57.7 95.8,58.5 96.2,59.4 96.6,60.3 97.0,61.2 97.5,62.1 97.9,63.0 98.3,63.9 98.8,64.9 99.2,65.8 99.6,66.8 100.0,67.7 100.5,68.7 100.9,69.7 101.3,70.7 101.7,71.7 102.2,72.7 102.6,73.7 103.0,74.8 103.5,75.8 103.9,76.8 104.3,77.9 104.7,79.0 105.2,80.0 105.6,81.1 106.0,82.2 106.4,83.3 106.9,84.5 107.3,85.6 107.7,86.7 108.2,87.9 108.6,89.0 109.0,90.2 109.4,91.4 109.9,92.6 110.3,93.7 110.7,95.0 111.1,96.2 111.6,97.4 112.0,98.6 112.4,99.9 112.9,101.1 113.3,102.4 113.7,103.6 114.1,104.9 114.6,106.2 115.0,107.5 115.4,108.8 115.9,110.1 116.3,111.5 116.7,112.8 117.1,114.2 117.6,115.5 118.0,116.9 118.4,118.3 118.8,119.7 119.3,121.0 119.7,122.5 120.1,123.9 120.6,125.3 121.0,126.7 121.4,128.2 121.8,129.6 122.3,131.1 122.7,132.6 123.1,134.0 123.5,135.5 124.0,137.0 124.4,138.6 124.8,140.1 125.3,141.6 125.7,143.1 126.1,144.7 126.5,146.3 127.0,147.8 127.4,149.4 127.8,151.0 128.2,152.6 128.7,154.2 129.1,155.8 129.5,157.4 130.0,159.1 130.4,160.7 130.8,162.4 131.2,164.1 131.7,165.7 132.1,167.4 132.5,169.1 133.0,170.8 133.4,172.5 133.8,174.2 134.2,176.0 134.7,177.7 135.1,179.5 135.5,181.2 135.9,183.0 136.4,184.8 136.8,186.6 137.2,188.4 137.7,190.2 138.1,192.0 138.5,193.8 138.9,195.7 139.4,197.5 139.8,199.4 140.2,201.3 140.6,203.1 141.1,205.0 141.5,206.9 141.9,208.8 142.4,210.7 142.8,212.7 143.2,214.6 143.6,216.5 144.1,218.5 144.5,220.5 144.9,222.4 145.3,224.4 145.8,226.4 146.2,228.4 146.6,230.4 147.1,232.4 147.5,234.5 147.9,236.5 148.3,238.6 148.8,240.6 149.2,242.7 149.6,244.8 150.1,246.9" fill="none" stroke="#1f6fb2" stroke-width="2.2"/><text x="12.599999999999998" y="78.22000000000001" font-size="13" font-weight="bold" fill="#1f6fb2">g</text><circle cx="95" cy="133" r="3.2" fill="#b5482f"/><text x="100" y="128" font-size="11" font-weight="bold" fill="#b5482f">S(1|−2)</text><circle cx="57" cy="19" r="3.2" fill="#1f6fb2"/><text x="62" y="14" font-size="11" font-weight="bold" fill="#1f6fb2">S(−1|4)</text></svg>
+<div class="small">f(x)=(x−1)²−2 &nbsp; g(x)=−½(x+1)²+4</div>
+</div>
+</div>
+
+<h3>Die 3 Darstellungsformen</h3>
+<table>
+<tr><th style="width:24%">Form</th><th style="width:28%">Gleichung</th><th>Was man direkt sieht</th></tr>
+<tr><td><b>Allgemeine Form</b><br><span class="small">(Normalform / Polynomform)</span></td><td class="f big">f(x) = ax² + bx + c</td><td><b>c</b> = y-Achsenabschnitt (0|c)</td></tr>
+<tr><td><b>Scheitelpunktform</b></td><td class="f big">f(x) = a(x − d)² + e</td><td>Scheitelpunkt <b>S(d|e)</b> &nbsp; <span class="small">Achtung Vorzeichen: (x<b>+</b>3)² → d = <b>−3</b></span></td></tr>
+<tr><td><b>Faktorisierte Form</b><br><span class="small">(Nullstellen-/Linearfaktorform)</span></td><td class="f big">f(x) = a(x − x₁)(x − x₂)</td><td>Nullstellen <b>x₁</b> und <b>x₂</b> &nbsp;<span class="small">(x+2) → x = −2</span></td></tr>
+</table>
+
+<h3>Umwandeln – Beispiel f(x) = x² − 6x + 5 in alle Formen</h3>
+<div class="cols">
+<div class="box ex"><span class="tag">Allg. → Scheitel</span><b>Quadratische Ergänzung</b><br>
+<span class="f">x² − 6x + 5</span><br>
+<span class="f">= x² − 6x <b style="color:#b5482f">+ 3² − 3²</b> + 5</span> <span class="small">(Hälfte von 6 = 3, quadriert)</span><br>
+<span class="f">= (x − 3)² − 9 + 5</span><br>
+<span class="f">= <b>(x − 3)² − 4</b></span> &nbsp;→ <b>S(3|−4)</b><br>
+<span class="small">Falls a ≠ 1: erst a aus den x-Termen ausklammern!<br>
+Schnellweg: <span class="f">x<sub>S</sub> = −<span class="frac"><span>b</span><span>2a</span></span></span>, &nbsp;y<sub>S</sub> = f(x<sub>S</sub>)</span>
+</div>
+<div class="box ex"><span class="tag">Allg. → Faktorisiert</span><b>Nullstellen berechnen</b><br>
+x² − 6x + 5 = 0 &nbsp;(p = −6, q = 5)<br>
+<span class="f">x = 3 ± √(9 − 5) = 3 ± 2</span><br>
+x₁ = 1, x₂ = 5 → <b>f(x) = (x − 1)(x − 5)</b><br>
+<span class="tag" style="margin-top:4px">Zurück → Allg.</span> einfach <b>ausmultiplizieren</b>:<br>
+(x−3)²−4 = x²−6x+9−4 = x²−6x+5 <br>
+<span class="small">Binomisch: (x−d)² = x² − 2dx + d²</span>
+</div>
+</div>
+
+<h3>Nullstellen berechnen: f(x) = 0</h3>
+<div class="cols">
+<div class="box key"><b>pq-Formel</b> (nur wenn a = 1, sonst erst durch a teilen!)<br>
+x² + px + q = 0 &nbsp;⇒&nbsp; <span class="f big">x = −<span class="frac"><span>p</span><span>2</span></span> ± √((<span class="frac"><span>p</span><span>2</span></span>)² − q)</span></div>
+<div class="box key"><b>abc-Formel</b> (Mitternachtsformel)<br>
+ax² + bx + c = 0 &nbsp;⇒&nbsp; <span class="f big">x = <span class="frac"><span>−b ± √(b² − 4ac)</span><span>2a</span></span></span></div>
+</div>
+<div class="cols">
+<div class="box"><b>Wurzel (Diskriminante) prüfen:</b><br>
+&gt; 0 → <b>2</b> Nullstellen &nbsp;|&nbsp; = 0 → <b>1</b> (Scheitel auf x-Achse) &nbsp;|&nbsp; &lt; 0 → <b>keine</b></div>
+<div class="box"><b>Abkürzungen ohne Formel:</b><br>
+• kein c: <b>x ausklammern</b>: 2x²−8x = 2x(x−4)=0 → x=0, x=4<br>
+• kein b: x² − 9 = 0 → x² = 9 → <b>x = ±3</b><br>
+• Scheitelform: (x−3)² − 4 = 0 → (x−3)² = 4 → x−3 = ±2 → 1; 5</div>
+</div>
+<div class="box warn"><b>Checkliste vor der Abgabe:</b> Vorzeichen bei p und q mitgenommen? · Bei a≠1 vorher durch a geteilt? · Bei (x+d)² ist der Scheitel bei <b>−d</b> · Ergebnis durch Einsetzen prüfen (f(x₁) = 0?)</div>
+</div>
+</body></html>
