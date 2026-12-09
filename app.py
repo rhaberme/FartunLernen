@@ -2,6 +2,7 @@
 import math
 import random
 from fractions import Fraction as F
+from pathlib import Path
 
 import matplotlib.pyplot as plt
 import streamlit as st
@@ -318,6 +319,39 @@ def seite_aufgaben():
     st.button("Nächste Aufgabe", on_click=neue_aufgabe, type="primary")
 
 
+# =================================================================== MATERIAL
+MATERIAL_DIR = Path(__file__).parent / "material"
+MATERIAL = [
+    ("Lernflyer", "Lernflyer.pdf",
+     "Alle Formeln und Regeln für die Klassenarbeit auf 2 Seiten.", None),
+    ("Aufgabenblätter 1–3", "Aufgabenblaetter.pdf",
+     "Lineare Funktionen · Quadratische Funktionen · Potenzgesetze", "Loesungen.pdf"),
+    ("Aufgabenblätter 4–7", "Aufgabenblaetter_2.pdf",
+     "Lineare Funktionen · Scheitelpunkt & Nullstellen ablesen · pq-Formel · Potenzgesetze",
+     "Loesungen_2.pdf"),
+]
+
+
+def seite_material():
+    st.title("Material zum Ausdrucken")
+    st.caption("Erst die Aufgaben selbst rechnen, dann mit den Lösungen vergleichen.")
+    for titel, datei, beschreibung, loesung in MATERIAL:
+        pfad = MATERIAL_DIR / datei
+        if not pfad.exists():
+            continue
+        with st.container(border=True):
+            st.subheader(titel)
+            st.write(beschreibung)
+            c1, c2 = st.columns(2)
+            c1.download_button(titel, pfad.read_bytes(), file_name=datei, mime="application/pdf",
+                               icon=":material/download:", type="primary", width="stretch",
+                               on_click="ignore", key=f"dl_{datei}")
+            if loesung and (MATERIAL_DIR / loesung).exists():
+                c2.download_button("Lösungen", (MATERIAL_DIR / loesung).read_bytes(), file_name=loesung,
+                                   mime="application/pdf", icon=":material/download:", width="stretch",
+                                   on_click="ignore", key=f"dl_{loesung}")
+
+
 # =================================================================== NAVIGATION
 with st.sidebar:
     st.radio("Schwierigkeit", ["Leicht", "Schwer"], key="level", on_change=level_gewechselt,
@@ -326,5 +360,6 @@ nav = st.navigation([
     st.Page(seite_lernen, title="Lernen", url_path="lernen", default=True),
     st.Page(seite_quiz, title="Quiz", url_path="quiz"),
     st.Page(seite_aufgaben, title="Aufgaben", url_path="aufgaben"),
+    st.Page(seite_material, title="Material", url_path="material"),
 ])
 nav.run()

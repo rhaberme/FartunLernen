@@ -489,10 +489,307 @@ b) −(x² − 4x) + 5 = −[(x−2)² − 4] + 5 = <b>−(x − 2)² + 9</b>, S
 </div>
 """
 
+# ================================================================ ÜBUNGSSET 2
+def sp(n):
+    return '<div class="space"></div>' * n
+
+
+blatt4 = f"""
+<div class="page lin">
+{head('Blatt 4 · Lineare Funktionen', 'lin')}
+<ol class="tasks">
+<li><b>Zeichnen.</b> Zeichne die Graphen mit Steigungsdreieck.
+<div class="cols" style="align-items:start">
+<ol class="sub">
+<li><span class="f">f(x) = x + 2</span></li>
+<li><span class="f">g(x) = −2x + 3</span></li>
+<li><span class="f">h(x) = {fr('1','3')}x − 2</span></li>
+<li><span class="f">k(x) = −{fr('3','4')}x + 1</span></li>
+<li><span class="f">l(x) = {fr('1','2')}x</span></li>
+</ol>
+<div>{blank}</div>
+</div></li>
+
+<li><b>Ablesen.</b> Bestimme die Funktionsgleichungen der drei Geraden.
+<div class="cols" style="align-items:center">
+<div>{plot(-6, 6, -5, 6, u=21, funcs=[(lambda x: -2*x+4, '#1f6fb2', 'f', 0.4), (lambda x: 0.75*x-2, '#b5482f', 'g', 4.6), (lambda x: 2, '#2e8a57', 'h', -5.6)])}</div>
+<div>f(x) = ______________________<br><br>g(x) = ______________________<br><br>h(x) = ______________________<br><br>
+<span class="small">Tipp: Eine waagerechte Gerade hat die Steigung m = 0.</span></div>
+</div></li>
+</ol>
+</div>
+
+<div class="page lin">
+<ol class="tasks" start="3">
+<li><b>Gerade durch zwei Punkte.</b> Bestimme die Funktionsgleichung.
+<div class="cols"><ol class="sub">
+<li>A(2|3), B(4|7)</li><li>A(−1|5), B(2|−1)</li></ol>
+<ol class="sub" start="3"><li>A(0|4), B(6|1)</li><li>A(−4|−1), B(4|5)</li></ol></div>
+{sp(6)}</li>
+
+<li><b>Ein Punkt und Steigung.</b> Bestimme die Funktionsgleichung.
+<ol class="sub">
+<li>Steigung m = −2, Punkt P(3|1)</li>
+<li>Steigung m = {fr('2','3')}, Punkt P(6|5)</li>
+<li>Die Gerade ist parallel zu y = −x + 5 und geht durch P(2|6).</li>
+</ol>
+{sp(4)}</li>
+
+<li><b>Nullstellen & Punktprobe.</b>
+<ol class="sub">
+<li>Berechne die Nullstellen von <span class="f">f(x) = 3x − 12</span>, <span class="f">g(x) = −{fr('1','2')}x + 3</span> und <span class="f">h(x) = 4x + 2</span>.</li>
+<li>Prüfe, ob P(2|−6) und Q(5|2) auf dem Graphen von f liegen.</li>
+</ol>
+{sp(4)}</li>
+</ol>
+</div>
+"""
+
+blatt5 = f"""
+<div class="page quad">
+{head('Blatt 5 · Scheitel & Nullstellen', 'quad')}
+<div class="box key" style="margin-top:0">
+<b>Scheitelpunktform</b> <span class="f">f(x) = a(x − d)² + e</span> → Scheitelpunkt <b>S(d|e)</b>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+<b>Linearfaktorform</b> <span class="f">f(x) = a(x − x₁)(x − x₂)</span> → Nullstellen <b>x₁</b> und <b>x₂</b><br>
+<span class="small">Achtung Vorzeichen: (x <b>+</b> 3) gehört zu <b>−3</b>, (x <b>−</b> 3) gehört zu <b>+3</b>. Ein einzelnes x (ohne Klammer) gehört zur Nullstelle <b>0</b>.</span>
+</div>
+<ol class="tasks">
+<li><b>Scheitelpunkt ablesen.</b> Gib den Scheitelpunkt S an.
+<div class="cols" style="grid-template-columns:repeat(4,1fr)">
+<div>a) <span class="f">(x − 4)² + 2</span></div><div>b) <span class="f">(x + 1)² − 5</span></div>
+<div>c) <span class="f">−(x − 3)² + 7</span></div><div>d) <span class="f">2(x + 5)² − 1</span></div>
+<div>e) <span class="f">x² + 6</span></div><div>f) <span class="f">−0,5(x − 2)²</span></div>
+<div>g) <span class="f">3(x + 2,5)² − 4</span></div><div>h) <span class="f">−(x + 4)² − 3</span></div>
+</div>{sp(2)}</li>
+
+<li><b>Nullstellen ablesen.</b> Gib die Nullstellen an.
+<div class="cols" style="grid-template-columns:repeat(4,1fr)">
+<div>a) <span class="f">(x − 2)(x − 6)</span></div><div>b) <span class="f">(x + 3)(x − 1)</span></div>
+<div>c) <span class="f">−(x + 4)(x + 2)</span></div><div>d) <span class="f">2(x − 5)(x + 5)</span></div>
+<div>e) <span class="f">x(x − 7)</span></div><div>f) <span class="f">−3x(x + 1)</span></div>
+<div>g) <span class="f">0,5(x − 1,5)(x + 2)</span></div><div>h) <span class="f">(x − 3)(x − 3)</span></div>
+</div>{sp(2)}</li>
+
+<li><b>Zuordnen.</b> Welche Gleichung gehört zu welchem Graphen? Begründe mit Scheitelpunkt oder Nullstellen. Zwei Gleichungen bleiben übrig.
+<div class="cols" style="align-items:center">
+<div>{plot(-6, 6, -5, 5, u=20, funcs=[(lambda x: (x-2)**2-4, '#b5482f', 'A', 4.5), (lambda x: -(x+1)*(x-3), '#1f6fb2', 'B', 2.2), (lambda x: (x+3)**2-1, '#2e8a57', 'C', -5.2)])}</div>
+<div>
+① <span class="f">f(x) = (x − 2)² − 4</span><br>
+② <span class="f">f(x) = −(x + 1)(x − 3)</span><br>
+③ <span class="f">f(x) = (x + 3)² − 1</span><br>
+④ <span class="f">f(x) = (x + 2)² − 4</span><br>
+⑤ <span class="f">f(x) = −(x − 1)(x + 3)</span><br><br>
+A: ____ &nbsp;&nbsp; B: ____ &nbsp;&nbsp; C: ____
+</div>
+</div></li>
+
+<li><b>Beide Formen gegeben.</b> Gib Scheitelpunkt und Nullstellen an und zeichne den Graphen.
+<div class="cols" style="align-items:start">
+<div>
+a) <span class="f">f(x) = (x − 1)² − 4 = (x + 1)(x − 3)</span><br><br>
+b) <span class="f">g(x) = −2(x + 2)² + 2 = −2(x + 3)(x + 1)</span><br><br>
+<span class="small">Tipp: Erst S und die Nullstellen einzeichnen, dann die Parabel durch diese drei Punkte zeichnen.</span>
+</div>
+<div>{plot(-5, 4, -5, 4, u=19)}</div>
+</div></li>
+</ol>
+</div>
+"""
+
+blatt6 = f"""
+<div class="page quad">
+{head('Blatt 6 · Die pq-Formel', 'quad')}
+<div class="box key" style="margin-top:0">
+<div class="cols" style="align-items:center;margin:0;grid-template-columns:1.1fr 1fr">
+<div><span class="f big">x² + px + q = 0 &nbsp;⇒&nbsp; x = −{fr('p','2')} ± √(({fr('p','2')})² − q)</span></div>
+<div class="small" style="color:#1d2430">
+① Normalform herstellen: alles auf eine Seite, vor x² muss <b>1</b> stehen (sonst durch a teilen)<br>
+② p und q <b>mit Vorzeichen</b> ablesen<br>
+③ Einsetzen, erst den Teil unter der Wurzel ausrechnen<br>
+④ Unter der Wurzel: &gt; 0 → 2 Lösungen · = 0 → 1 Lösung · &lt; 0 → keine</div>
+</div></div>
+<ol class="tasks">
+<li><b>p und q bestimmen.</b> Gib p und q an (Vorzeichen!).
+<div class="cols3">
+<div>a) <span class="f">x² + 6x + 8 = 0</span></div><div>b) <span class="f">x² − 5x + 4 = 0</span></div><div>c) <span class="f">x² + 2x − 15 = 0</span></div>
+<div>d) <span class="f">x² − x − 20 = 0</span></div><div>e) <span class="f">x² − 9x = 0</span></div><div>f) <span class="f">x² − 16 = 0</span></div>
+</div>{sp(2)}</li>
+
+<li><b>pq-Formel anwenden.</b> Löse die Gleichungen aus Aufgabe 1 a)–d) und zusätzlich:
+<div class="cols" style="grid-template-columns:repeat(4,1fr)">
+<div>e) <span class="f">x² − 10x + 25 = 0</span></div><div>f) <span class="f">x² + 4x + 7 = 0</span></div>
+<div>g) <span class="f">x² − 8x + 12 = 0</span></div><div>h) <span class="f">x² + 3x − 28 = 0</span></div>
+</div>{sp(9)}</li>
+
+<li><b>Erst durch a teilen.</b> Bringe die Gleichung in Normalform und löse sie.
+<div class="cols" style="grid-template-columns:repeat(4,1fr)">
+<div>a) <span class="f">2x² + 4x − 30 = 0</span></div><div>b) <span class="f">3x² − 18x + 15 = 0</span></div>
+<div>c) <span class="f">−x² + 2x + 8 = 0</span></div><div>d) <span class="f">0,5x² + x − 12 = 0</span></div>
+</div>{sp(5)}</li>
+</ol>
+</div>
+
+<div class="page quad">
+<ol class="tasks" start="4">
+<li><b>Erst umstellen.</b> Bringe alles auf eine Seite (= 0) und löse dann mit der pq-Formel.
+<div class="cols" style="grid-template-columns:repeat(4,1fr)">
+<div>a) <span class="f">x² + 4x = 12</span></div><div>b) <span class="f">x² = 3x + 10</span></div>
+<div>c) <span class="f">x(x + 5) = 14</span></div><div>d) <span class="f">(x + 1)² = 4x + 4</span></div>
+</div>{sp(6)}</li>
+
+<li><b>Krumme Ergebnisse.</b> Löse und runde auf zwei Nachkommastellen.
+<div class="cols3">
+<div>a) <span class="f">x² + 4x + 1 = 0</span></div><div>b) <span class="f">x² − 6x + 4 = 0</span></div><div>c) <span class="f">x² + x − 1 = 0</span></div>
+</div>{sp(4)}</li>
+
+<li><b>Nullstellen von Funktionen.</b> Berechne die Nullstellen. Was bedeutet das Ergebnis jeweils für den Graphen?
+<div class="cols3">
+<div>a) <span class="f">f(x) = x² − 2x − 8</span></div><div>b) <span class="f">g(x) = x² + 6x + 9</span></div><div>c) <span class="f">h(x) = x² − 4x + 5</span></div>
+</div>{sp(5)}</li>
+</ol>
+</div>
+"""
+
+blatt7 = f"""
+<div class="page pot">
+{head('Blatt 7 · Potenzgesetze', 'pot')}
+<ol class="tasks">
+<li><b>Vereinfache.</b>
+<div class="cols" style="grid-template-columns:repeat(4,1fr)">
+<div>a) <span class="f">x⁴ · x⁶</span></div><div>b) <span class="f">a⁹ : a⁴</span></div><div>c) <span class="f">(b³)³</span></div><div>d) <span class="f">5² · 4²</span></div>
+<div>e) <span class="f">15³ : 5³</span></div><div>f) <span class="f">y⁻² · y⁶</span></div><div>g) <span class="f">(3x³)²</span></div><div>h) <span class="f">z⁵ · z⁻⁵</span></div>
+</div>{sp(2)}</li>
+
+<li><b>Negative und gebrochene Exponenten.</b> Schreibe als Bruch, Potenz oder berechne.
+<div class="cols" style="grid-template-columns:repeat(4,1fr)">
+<div>a) <span class="f">3⁻²</span></div><div>b) <span class="f">4<sup>3/2</sup></span></div><div>c) <span class="f">10⁻³</span></div><div>d) <span class="f">{fr('1','a³')}</span> als Potenz</div>
+<div>e) <span class="f">∜x</span> als Potenz</div><div>f) <span class="f">25<sup>1/2</sup></span></div><div>g) <span class="f">27<sup>2/3</sup></span></div><div>h) <span class="f">16<sup>−1/4</sup></span></div>
+</div>{sp(2)}</li>
+
+<li><b>Vereinfache so weit wie möglich</b> (Ergebnis ohne negative Exponenten).
+<div class="cols3">
+<div>a) <span class="f">(2x³y)² · x⁻⁴</span></div>
+<div>b) <span class="f">{fr('a⁵ b⁻¹','a³ b²')}</span></div>
+<div>c) <span class="f">{fr('(x²)³ · x⁻⁵','x⁻²')}</span></div>
+<div>d) <span class="f">(3a⁻²)⁻¹</span></div>
+<div>e) <span class="f">{fr('8x⁶y²','4x³y⁵')}</span></div>
+<div>f) <span class="f">x<sup>1/3</sup> · x<sup>5/3</sup></span></div>
+</div>{sp(4)}</li>
+
+<li><b>Richtig oder falsch?</b> Korrigiere die falschen Aussagen.
+<div class="cols3">
+<div>a) <span class="f">a³ · a⁴ = a⁷</span></div><div>b) <span class="f">(2a)² = 2a²</span></div><div>c) <span class="f">3² + 3² = 3⁴</span></div>
+<div>d) <span class="f">x⁶ : x² = x³</span></div><div>e) <span class="f">(−2)⁴ = 16</span></div><div>f) <span class="f">a⁻¹ = {fr('1','a')}</span></div>
+</div>{sp(2)}</li>
+
+<li><b>Zehnerpotenzen.</b>
+<div class="cols"><div>a) <span class="f">(4 · 10³) · (2 · 10⁵)</span></div><div>b) <span class="f">(9 · 10⁻²) : (3 · 10⁴)</span></div>
+<div>c) 0,00045 in wissenschaftlicher Schreibweise</div><div>d) <span class="f">3,2 · 10⁶</span> als normale Zahl</div></div>
+{sp(2)}</li>
+</ol>
+</div>
+"""
+
+loes2 = f"""
+<div class="page">
+<h1>Lösungen zu Blatt 4–7 <small>Erst selbst rechnen, dann vergleichen!</small></h1>
+<h2 class="lin">Blatt 4 · Lineare Funktionen</h2>
+<div class="cols" style="align-items:start">
+<div class="sol">
+<b>1)</b> Graphen siehe rechts:<br>
+f: Start (0|2), 1 rechts 1 hoch<br>
+g: Start (0|3), 1 rechts 2 runter<br>
+h: Start (0|−2), 3 rechts 1 hoch<br>
+k: Start (0|1), 4 rechts 3 runter<br>
+l: Start (0|0), 2 rechts 1 hoch<br><br>
+<b>2)</b> f(x) = −2x + 4 &nbsp;·&nbsp; g(x) = ¾x − 2 &nbsp;·&nbsp; h(x) = 2<br><br>
+<b>3)</b> a) m = 4/2 = 2; 3 = 4 + b → <b>y = 2x − 1</b><br>
+b) m = −6/3 = −2; 5 = 2 + b → <b>y = −2x + 3</b><br>
+c) m = −3/6 = −½; b = 4 → <b>y = −½x + 4</b><br>
+d) m = 6/8 = ¾; −1 = −3 + b → <b>y = ¾x + 2</b><br><br>
+<b>4)</b> a) 1 = −6 + b → <b>y = −2x + 7</b><br>
+b) 5 = 4 + b → <b>y = ⅔x + 1</b><br>
+c) m = −1; 6 = −2 + b → <b>y = −x + 8</b><br><br>
+<b>5)</b> a) f: x = 4 &nbsp; g: x = 6 &nbsp; h: x = −0,5<br>
+b) f(2) = −6 → P liegt drauf; f(5) = 3 ≠ 2 → Q nicht.
+</div>
+<div>{plot(-6, 6, -6, 6, u=16, funcs=[(lambda x: x+2, '#1f6fb2', 'f', 3.4), (lambda x: -2*x+3, '#b5482f', 'g', -1.2), (lambda x: x/3-2, '#2e8a57', 'h', 4.4), (lambda x: -0.75*x+1, '#8a3fb2', 'k', -5.6), (lambda x: x/2, '#555', 'l', 4.8)])}</div>
+</div>
+
+<h2 class="quad">Blatt 5 · Scheitelpunkt & Nullstellen</h2>
+<div class="cols sol">
+<div>
+<b>1)</b> a) S(4|2) b) S(−1|−5) c) S(3|7) d) S(−5|−1)<br>
+e) S(0|6) f) S(2|0) g) S(−2,5|−4) h) S(−4|−3)<br>
+<b>2)</b> a) 2; 6 &nbsp; b) −3; 1 &nbsp; c) −4; −2 &nbsp; d) 5; −5<br>
+e) 0; 7 &nbsp; f) 0; −1 &nbsp; g) 1,5; −2 &nbsp; h) 3 (doppelt)<br>
+</div>
+<div>
+<b>3)</b> A → ① (S(2|−4)) &nbsp; B → ② (NS −1; 3) &nbsp; C → ③ (S(−3|−1))<br>
+<span class="small">④ hätte S(−2|−4), ⑤ die NS 1 und −3 – passt zu keinem Graphen.</span><br>
+<b>4)</b> a) S(1|−4), NS −1; 3 &nbsp; b) S(−2|2), NS −3; −1
+<div class="center">{plot(-5, 4, -5, 4, u=12, funcs=[(lambda x: (x-1)**2-4, '#b5482f', 'f', 2.6), (lambda x: -2*(x+2)**2+2, '#1f6fb2', 'g', -3.6)], points=[(1,-4,'','#b5482f'),(-1,0,'','#b5482f'),(3,0,'','#b5482f'),(-2,2,'','#1f6fb2'),(-3,0,'','#1f6fb2')])}</div>
+</div>
+</div>
+</div>
+
+<div class="page">
+<h2 class="quad">Blatt 6 · pq-Formel</h2>
+<div class="cols sol">
+<div>
+<b>1)</b> a) p = 6, q = 8 &nbsp; b) p = −5, q = 4 &nbsp; c) p = 2, q = −15<br>
+d) p = −1, q = −20 &nbsp; e) p = −9, q = 0 &nbsp; f) p = 0, q = −16<br>
+<b>2)</b> a) −3 ± √(9 − 8) = −3 ± 1 → <b>x = −2; −4</b><br>
+b) 2,5 ± √(6,25 − 4) = 2,5 ± 1,5 → <b>x = 4; 1</b><br>
+c) −1 ± √(1 + 15) = −1 ± 4 → <b>x = 3; −5</b><br>
+d) 0,5 ± √(0,25 + 20) = 0,5 ± 4,5 → <b>x = 5; −4</b><br>
+e) 5 ± √(25 − 25) = 5 ± 0 → <b>x = 5</b> (eine Lösung)<br>
+f) −2 ± √(4 − 7) → Wurzel aus −3 → <b>keine Lösung</b><br>
+g) 4 ± √(16 − 12) = 4 ± 2 → <b>x = 6; 2</b><br>
+h) −1,5 ± √(2,25 + 28) = −1,5 ± 5,5 → <b>x = 4; −7</b><br>
+<b>3)</b> a) :2 → x² + 2x − 15 = 0 → <b>x = 3; −5</b><br>
+b) :3 → x² − 6x + 5 = 0 → 3 ± 2 → <b>x = 5; 1</b><br>
+c) :(−1) → x² − 2x − 8 = 0 → 1 ± 3 → <b>x = 4; −2</b><br>
+d) :0,5 (also ·2) → x² + 2x − 24 = 0 → −1 ± 5 → <b>x = 4; −6</b>
+</div>
+<div>
+<b>4)</b> a) x² + 4x − 12 = 0 → −2 ± 4 → <b>x = 2; −6</b><br>
+b) x² − 3x − 10 = 0 → 1,5 ± 3,5 → <b>x = 5; −2</b><br>
+c) x² + 5x − 14 = 0 → −2,5 ± 4,5 → <b>x = 2; −7</b><br>
+d) x² + 2x + 1 = 4x + 4 → x² − 2x − 3 = 0 → 1 ± 2 → <b>x = 3; −1</b><br>
+<b>5)</b> a) −2 ± √3 → <b>x ≈ −0,27; −3,73</b><br>
+b) 3 ± √5 → <b>x ≈ 5,24; 0,76</b><br>
+c) −0,5 ± √1,25 → <b>x ≈ 0,62; −1,62</b><br>
+<b>6)</b> a) 1 ± 3 → <b>x = 4; −2</b> → schneidet die x-Achse zweimal<br>
+b) −3 ± 0 → <b>x = −3</b> → berührt die x-Achse (Scheitel liegt darauf)<br>
+c) 2 ± √(4 − 5) → <b>keine</b> → Parabel liegt ganz über der x-Achse
+</div>
+</div>
+
+<h2 class="pot">Blatt 7 · Potenzgesetze</h2>
+<div class="cols sol">
+<div>
+<b>1)</b> a) x¹⁰ b) a⁵ c) b⁹ d) 20² = 400 e) 3³ = 27 f) y⁴ g) 9x⁶ h) z⁰ = 1<br>
+<b>2)</b> a) 1/9 b) (√4)³ = 8 c) 1/1000 = 0,001 d) a⁻³ e) x<sup>1/4</sup> f) 5 g) (∛27)² = 9 h) 1/2<br>
+<b>3)</b> a) 4x⁶y² · x⁻⁴ = <b>4x²y²</b> &nbsp; b) a²b⁻³ = <b>a²/b³</b><br>
+c) x⁶⁻⁵⁻⁽⁻²⁾ = <b>x³</b> &nbsp; d) 3⁻¹a² = <b>a²/3</b> &nbsp; e) <b>2x³/y³</b> &nbsp; f) <b>x²</b>
+</div>
+<div>
+<b>4)</b> a) <b>richtig</b> &nbsp; b) falsch: 4a² &nbsp; c) falsch: 9 + 9 = 18 = 2·3², aber 3⁴ = 81<br>
+d) falsch: x⁴ &nbsp; e) <b>richtig</b> &nbsp; f) <b>richtig</b><br>
+<b>5)</b> a) 8 · 10⁸ &nbsp; b) 3 · 10⁻⁶ &nbsp; c) 4,5 · 10⁻⁴ &nbsp; d) 3 200 000
+</div>
+</div>
+</div>
+"""
+
 files = {
     'Lernflyer.html': doc('Lernflyer Mathe', flyer),
     'Aufgabenblaetter.html': doc('Aufgabenblätter', blatt1 + blatt2 + blatt3),
     'Loesungen.html': doc('Lösungen', loes),
+    'Aufgabenblaetter_2.html': doc('Aufgabenblätter 4–7', blatt4 + blatt5 + blatt6 + blatt7),
+    'Loesungen_2.html': doc('Lösungen 4–7', loes2),
 }
 for name, html in files.items():
     with open(os.path.join(OUT, name), 'w', encoding='utf-8') as fh:
