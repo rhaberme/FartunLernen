@@ -149,34 +149,40 @@ def seite_aufgaben():
 
 # =================================================================== MATERIAL
 MATERIAL_DIR = Path(__file__).parent / "material"
-MATERIAL = [
-    ("Lernblätter", "Lernblaetter.pdf",
-     "Polynomfunktionen · Nullstellen · Linearfaktoren & gegenseitige Lage",
-     None),
-    ("Arbeitsblätter 1–5", "Arbeitsblaetter.pdf",
-     "Globaler Verlauf · Symmetrie · Nullstellen · Linearfaktordarstellung · Gegenseitige Lage",
-     "Arbeitsblaetter_Loesungen.pdf"),
-]
+# Stufe -> [(Titel, PDF, Beschreibung, Lösungs-PDF oder None)]
+MATERIAL = {
+    "Leicht": [
+        ("Lernblätter (leicht)", "Lernblaetter_leicht.pdf",
+         "5 Seiten, eine pro Thema: Schritt für Schritt erklärt, mit Kurz-Check.", None),
+        ("Arbeitsblätter (leicht)", "Arbeitsblaetter_leicht.pdf",
+         "5 Blätter mit Tabellen und Lücken zum Ausfüllen.", "Arbeitsblaetter_leicht_Loesungen.pdf"),
+    ],
+    "Schwer": [
+        ("Lernblätter (schwer)", "Lernblaetter.pdf",
+         "3 Seiten: alle Regeln und Beispiele für die Klassenarbeit.", None),
+        ("Arbeitsblätter (schwer)", "Arbeitsblaetter.pdf",
+         "5 Blätter auf Klassenarbeits-Niveau.", "Arbeitsblaetter_Loesungen.pdf"),
+    ],
+}
+
+
+def download(spalte, text, datei, **kwargs):
+    spalte.download_button(text, (MATERIAL_DIR / datei).read_bytes(), file_name=datei, mime="application/pdf",
+                           icon=":material/download:", width="stretch", on_click="ignore", key=f"dl_{datei}", **kwargs)
 
 
 def seite_material():
     st.title("Material zum Ausdrucken")
-    st.caption("Erst die Aufgaben selbst rechnen, dann mit den Lösungen vergleichen.")
-    for titel, datei, beschreibung, loesung in MATERIAL:
-        pfad = MATERIAL_DIR / datei
-        if not pfad.exists():
-            continue
-        with st.container(border=True):
-            st.subheader(titel)
-            st.write(beschreibung)
-            c1, c2 = st.columns(2)
-            c1.download_button(titel, pfad.read_bytes(), file_name=datei, mime="application/pdf",
-                               icon=":material/download:", type="primary", width="stretch",
-                               on_click="ignore", key=f"dl_{datei}")
-            if loesung and (MATERIAL_DIR / loesung).exists():
-                c2.download_button("Lösungen", (MATERIAL_DIR / loesung).read_bytes(), file_name=loesung,
-                                   mime="application/pdf", icon=":material/download:", width="stretch",
-                                   on_click="ignore", key=f"dl_{loesung}")
+    st.caption("Themen: " + " · ".join(THEMEN) + ". Erst selbst rechnen, dann mit den Lösungen vergleichen.")
+    for stufe, eintraege in MATERIAL.items():
+        st.subheader(stufe)
+        for titel, datei, beschreibung, loesung in eintraege:
+            with st.container(border=True):
+                st.markdown(f"**{titel}**  \n{beschreibung}")
+                c1, c2 = st.columns(2)
+                download(c1, titel, datei, type="primary")
+                if loesung:
+                    download(c2, "Lösungen", loesung)
 
 
 # =================================================================== NAVIGATION

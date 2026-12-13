@@ -1,0 +1,6 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+# Screenshots aus dem Chat und Schulmaterial bleiben lokal
+material/Screenshot_*
